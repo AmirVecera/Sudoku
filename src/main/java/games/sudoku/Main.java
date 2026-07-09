@@ -1,4 +1,4 @@
-package com.example.demo;
+package games.sudoku;
 
 import javafx.application.Application;
 import javafx.fxml.FXMLLoader;

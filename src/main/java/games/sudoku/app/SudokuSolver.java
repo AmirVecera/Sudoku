@@ -1,4 +1,4 @@
-package com.example.demo.app;
+package games.sudoku.app;
 
 import java.util.Arrays;
 import java.util.Random;

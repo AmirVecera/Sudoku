@@ -1,4 +1,4 @@
-package com.example.demo;
+package games.sudoku;
 
 import javafx.animation.*;
 import javafx.event.ActionEvent;

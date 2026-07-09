@@ -1,4 +1,4 @@
-package com.example.demo.app;
+package games.sudoku.app;
 
 public enum HardLevel {
     SUPER_EASY(2),

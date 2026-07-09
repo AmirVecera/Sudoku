@@ -1,8 +1,6 @@
-package com.example.demo;
+package games.sudoku;
 
-import com.example.demo.app.HardLevel;
-import com.example.demo.app.SudokuMaker;
-import com.example.demo.app.SudokuSolver;
+import games.sudoku.app.*;
 import javafx.animation.Animation;
 import javafx.animation.FadeTransition;
 import javafx.animation.Interpolator;
