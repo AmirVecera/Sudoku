@@ -5,7 +5,7 @@
 <?import javafx.scene.text.Font?>
 <?import javafx.scene.text.Text?>
 
-<AnchorPane fx:id="anchorPane" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="420.0" prefWidth="420.0" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.demo.MenuButtonController">
+<AnchorPane fx:id="anchorPane" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="420.0" prefWidth="420.0" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="games.sudoku.MenuButtonController">
    <children>
       <Rectangle fx:id="butPlay" arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="75.0" layoutX="110.0" layoutY="46.0" onMouseClicked="#switchToHard" stroke="BLACK" strokeType="INSIDE" strokeWidth="3.0" width="200.0" AnchorPane.leftAnchor="110.0" AnchorPane.topAnchor="40.0" />
       <Rectangle fx:id="butRules" arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="75.0" layoutX="121.0" layoutY="173.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="3.0" width="200.0" AnchorPane.leftAnchor="110.0" AnchorPane.rightAnchor="110.0" />
