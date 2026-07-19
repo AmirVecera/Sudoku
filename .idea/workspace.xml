@@ -4,17 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="855bda48-2b0c-4db6-808c-f305c6d8d8af" name="Changes" comment="move resources">
-      <change afterPath="$PROJECT_DIR$/src/main/java/games/sudoku/HardButtonController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/games/sudoku/CongratulationController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/games/sudoku/CongratulationController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/games/sudoku/DeskController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/games/sudoku/DeskController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/games/sudoku/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/games/sudoku/Main.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/games/sudoku/MenuButtonController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/games/sudoku/MenuButtonController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/games/sudoku/SplashscreenController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/games/sudoku/SplashscreenController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/module-info.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/module-info.java" afterDir="false" />
-    </list>
+    <list default="true" id="855bda48-2b0c-4db6-808c-f305c6d8d8af" name="Changes" comment="1" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -156,7 +146,39 @@
       <option name="project" value="LOCAL" />
       <updated>1784447705667</updated>
     </task>
-    <option name="localTasksCounter" value="6" />
+    <task id="LOCAL-00006" summary="move resources">
+      <option name="closed" value="true" />
+      <created>1784447845546</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1784447845546</updated>
+    </task>
+    <task id="LOCAL-00007" summary="minor changes">
+      <option name="closed" value="true" />
+      <created>1784447984215</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1784447984215</updated>
+    </task>
+    <task id="LOCAL-00008" summary="1">
+      <option name="closed" value="true" />
+      <created>1784448022455</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1784448022455</updated>
+    </task>
+    <task id="LOCAL-00009" summary="minor changes">
+      <option name="closed" value="true" />
+      <created>1784448119060</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1784448119060</updated>
+    </task>
+    <option name="localTasksCounter" value="10" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -190,6 +212,8 @@
     <MESSAGE value="remove .idea package from git" />
     <MESSAGE value="change wrong controller names" />
     <MESSAGE value="move resources" />
-    <option name="LAST_COMMIT_MESSAGE" value="move resources" />
+    <MESSAGE value="1" />
+    <MESSAGE value="minor changes" />
+    <option name="LAST_COMMIT_MESSAGE" value="minor changes" />
   </component>
 </project>
