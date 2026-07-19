@@ -18,7 +18,7 @@ public class Main extends Application {
         stage.setScene(scene);
 
         stage.setTitle("Sudoku");
-        Image image = new Image(new FileInputStream("src/main/resources/images/icon.png"));
+        Image image = new Image(new FileInputStream("src/main/resources/games/sudoku/images/icon.png"));
         stage.getIcons().add(image);
         stage.setResizable(false);
         stage.show();

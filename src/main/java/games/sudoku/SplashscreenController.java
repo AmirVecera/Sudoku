@@ -128,7 +128,7 @@ public class SplashscreenController implements Initializable {
 
         Font myFont = null;
         try {
-            myFont = Font.loadFont(new FileInputStream(new File("src/main/resources/fonts/ARCADECLASSIC.TTF")), 150);
+            myFont = Font.loadFont(new FileInputStream(("src/main/resources/games/sudoku/fonts/ARCADECLASSIC.TTF")), 150);
         } catch (FileNotFoundException e) {
             e.printStackTrace();
         }

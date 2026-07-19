@@ -18,7 +18,7 @@ public class CongratulationController implements Initializable {
     public void initialize(URL url, ResourceBundle resourceBundle) {
         Font myFont = null;
         try {
-            myFont = Font.loadFont(new FileInputStream("src/main/resources/fonts/ARCADECLASSIC.TTF"), 40);
+            myFont = Font.loadFont(new FileInputStream(("src/main/resources/games/sudoku/fonts/ARCADECLASSIC.TTF")), 40);
         } catch (FileNotFoundException e) {
             e.printStackTrace();
         }

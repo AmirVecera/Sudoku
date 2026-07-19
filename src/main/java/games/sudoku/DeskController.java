@@ -456,7 +456,7 @@ public class DeskController implements Initializable {
     public void textFont(Text[][] texts) {
         Font myFont = null;
         try {
-            myFont = Font.loadFont(new FileInputStream("src/main/resources/fonts/ARCADECLASSIC.TTF"), 50);
+            myFont = Font.loadFont(new FileInputStream(("src/main/resources/games/sudoku/fonts/ARCADECLASSIC.TTF")), 50);
         } catch (FileNotFoundException e) {
             e.printStackTrace();
         }

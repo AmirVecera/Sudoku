@@ -8,32 +8,32 @@
    <children>
       <ImageView fx:id="super_easy" fitHeight="140.0" fitWidth="140.0" layoutY="64.0" onMouseClicked="#switchToDesk" pickOnBounds="true" preserveRatio="true" AnchorPane.topAnchor="70.0">
          <image>
-            <Image url="@../../../images/super_easy.png" />
+            <Image url="@images/super_easy.png" />
          </image>
       </ImageView>
       <ImageView fx:id="easy" fitHeight="140.0" fitWidth="140.0" layoutX="140.0" onMouseClicked="#switchToDesk" pickOnBounds="true" preserveRatio="true">
          <image>
-            <Image url="@../../../images/easy.png" />
+            <Image url="@images/easy.png" />
          </image>
       </ImageView>
       <ImageView fx:id="normal" fitHeight="140.0" fitWidth="140.0" layoutX="280.0" layoutY="82.0" onMouseClicked="#switchToDesk" pickOnBounds="true" preserveRatio="true" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="70.0">
          <image>
-            <Image url="@../../../images/normal.png" />
+            <Image url="@images/normal.png" />
          </image>
       </ImageView>
       <ImageView fx:id="hard" fitHeight="140.0" fitWidth="140.0" layoutX="280.0" layoutY="210.0" onMouseClicked="#switchToDesk" pickOnBounds="true" preserveRatio="true" AnchorPane.bottomAnchor="70.0" AnchorPane.rightAnchor="0.0">
          <image>
-            <Image url="@../../../images/hard.png" />
+            <Image url="@images/hard.png" />
          </image>
       </ImageView>
       <ImageView fx:id="super_hard" fitHeight="140.0" fitWidth="140.0" layoutX="140.0" layoutY="280.0" onMouseClicked="#switchToDesk" pickOnBounds="true" preserveRatio="true">
          <image>
-            <Image url="@../../../images/super_hard.png" />
+            <Image url="@images/super_hard.png" />
          </image>
       </ImageView>
       <ImageView fx:id="expert" fitHeight="140.0" fitWidth="140.0" layoutY="210.0" onMouseClicked="#switchToDesk" pickOnBounds="true" preserveRatio="true" AnchorPane.bottomAnchor="70.0" AnchorPane.leftAnchor="0.0">
          <image>
-            <Image url="@../../../images/expert.png" />
+            <Image url="@images/expert.png" />
          </image>
       </ImageView>
    </children>

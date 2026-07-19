@@ -48,7 +48,7 @@ public class MenuButtonController implements Initializable {
         anchorPane.setBackground(new Background(new BackgroundFill(Color.WHITE, null, null)));
         Font myFont = null;
         try {
-            myFont = Font.loadFont(new FileInputStream(new File("src/main/resources/fonts/ARCADECLASSIC.TTF")), 50);
+            myFont = Font.loadFont(new FileInputStream("src/main/resources/games/sudoku/fonts/ARCADECLASSIC.TTF"), 50);
         } catch (FileNotFoundException e) {
             e.printStackTrace();
         }
