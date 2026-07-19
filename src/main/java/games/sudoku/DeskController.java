@@ -355,7 +355,6 @@ public class DeskController implements Initializable {
     private Rectangle rectangle99;
     private Stage stage;
     private Scene scene;
-    private Parent root;
 
     @Override
     public void initialize(URL url, ResourceBundle resourceBundle) {
@@ -490,9 +489,9 @@ public class DeskController implements Initializable {
     }
 
     public void switchToCongratScreen() throws IOException {
-        root = FXMLLoader.load(getClass().getResource("congratulation_screen.fxml"));
+        FXMLLoader fxmlLoader = new FXMLLoader(Main.class.getResource("congratulation_screen.fxml"));
         stage = (Stage) rectangle11.getScene().getWindow();
-        scene = new Scene(root);
+        scene = new Scene(fxmlLoader.load());
         stage.setScene(scene);
         stage.show();
     }

@@ -54,9 +54,9 @@ public class SplashscreenController implements Initializable {
     private Parent root;
 
     public void switchToMenu(MouseEvent event) throws IOException {
-        root = FXMLLoader.load(getClass().getResource("menu.fxml"));
+        FXMLLoader fxmlLoader = new FXMLLoader(Main.class.getResource("menu.fxml"));
         stage = (Stage) ((Node)event.getSource()).getScene().getWindow();
-        scene = new Scene(root);
+        scene = new Scene(fxmlLoader.load());
         stage.setScene(scene);
         stage.show();
     }

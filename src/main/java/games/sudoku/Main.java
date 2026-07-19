@@ -13,8 +13,8 @@ import java.io.IOException;
 public class Main extends Application {
     @Override
     public void start(Stage stage) throws IOException {
-        Parent root = FXMLLoader.load(getClass().getResource("splashscreen.fxml"));
-        Scene scene = new Scene(root);
+        FXMLLoader fxmlLoader = new FXMLLoader(Main.class.getResource("splashscreen.fxml"));
+        Scene scene = new Scene(fxmlLoader.load());
         stage.setScene(scene);
 
         stage.setTitle("Sudoku");

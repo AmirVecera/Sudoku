@@ -41,7 +41,6 @@ public class MenuButtonController implements Initializable {
 
     private Stage stage;
     private Scene scene;
-    private Parent root;
 
     @Override
     public void initialize(URL url, ResourceBundle resourceBundle) {
@@ -58,9 +57,9 @@ public class MenuButtonController implements Initializable {
     }
 
     public void switchToHard(MouseEvent event) throws IOException {
-        root = FXMLLoader.load(getClass().getResource("hard_level.fxml"));
+        FXMLLoader fxmlLoader = new FXMLLoader(Main.class.getResource("hard_level.fxml"));
         stage = (Stage) ((Node)event.getSource()).getScene().getWindow();
-        scene = new Scene(root);
+        scene = new Scene(fxmlLoader.load());
         stage.setScene(scene);
         stage.show();
     }
